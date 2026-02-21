@@ -1,0 +1,66 @@
+[
+  {
+    "vectorizer": "BoW",
+    "classifier": "MNB",
+    "label": "BoW + MNB",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "time_s": 2.59
+  },
+  {
+    "vectorizer": "BoW",
+    "classifier": "LogisticRegression",
+    "label": "BoW + LogisticRegression",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "time_s": 6.1
+  },
+  {
+    "vectorizer": "BoW",
+    "classifier": "LinearSVM",
+    "label": "BoW + LinearSVM",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "time_s": 3.45
+  },
+  {
+    "vectorizer": "BoW",
+    "classifier": "RandomForest",
+    "label": "BoW + RandomForest",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "time_s": 4.72
+  },
+  {
+    "vectorizer": "TF-IDF",
+    "classifier": "MNB",
+    "label": "TF-IDF + MNB",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "time_s": 2.61
+  },
+  {
+    "vectorizer": "TF-IDF",
+    "classifier": "LogisticRegression",
+    "label": "TF-IDF + LogisticRegression",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "time_s": 7.17
+  },
+  {
+    "vectorizer": "TF-IDF",
+    "classifier": "LinearSVM",
+    "label": "TF-IDF + LinearSVM",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "time_s": 3.71
+  },
+  {
+    "vectorizer": "TF-IDF",
+    "classifier": "RandomForest",
+    "label": "TF-IDF + RandomForest",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "time_s": 5.12
+  }
+]

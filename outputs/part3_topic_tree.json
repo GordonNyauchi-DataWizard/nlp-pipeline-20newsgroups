@@ -1,0 +1,63 @@
+{
+  "0": {
+    "label": "does / people / system / apple",
+    "size": 3000,
+    "sub_clusters": {
+      "0": {
+        "size": 1500,
+        "label": "processor / drive / hardware / memory"
+      },
+      "1": {
+        "size": 750,
+        "label": "font / linux / widget / motif"
+      },
+      "2": {
+        "size": 750,
+        "label": "manager / memory / service / explorer"
+      }
+    }
+  },
+  "1": {
+    "label": "rights / government / vote / argument",
+    "size": 2250,
+    "sub_clusters": {}
+  },
+  "2": {
+    "label": "christian / prayer / many / meditation",
+    "size": 2250,
+    "sub_clusters": {}
+  },
+  "3": {
+    "label": "dealer / brake / chain / miles",
+    "size": 1500,
+    "sub_clusters": {}
+  },
+  "4": {
+    "label": "surgery / should / encryption / although",
+    "size": 2250,
+    "sub_clusters": {}
+  },
+  "5": {
+    "label": "season / people / before / team",
+    "size": 3000,
+    "sub_clusters": {
+      "0": {
+        "size": 750,
+        "label": "asking / sell / sale / reasonable"
+      },
+      "1": {
+        "size": 1500,
+        "label": "game / error / score / stats"
+      },
+      "2": {
+        "size": 750,
+        "label": "drawing / resolution / software / frame"
+      }
+    }
+  },
+  "6": {
+    "label": "exploration / orbit / mars / program",
+    "size": 750,
+    "sub_clusters": {}
+  }
+}

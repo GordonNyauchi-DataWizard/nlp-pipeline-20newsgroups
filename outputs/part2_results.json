@@ -1,0 +1,26 @@
+[
+  {
+    "classifier": "MNB",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "time_s": 0.02
+  },
+  {
+    "classifier": "LogisticRegression",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "time_s": 1.54
+  },
+  {
+    "classifier": "LinearSVM",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "time_s": 1.41
+  },
+  {
+    "classifier": "RandomForest",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "time_s": 7.71
+  }
+]
