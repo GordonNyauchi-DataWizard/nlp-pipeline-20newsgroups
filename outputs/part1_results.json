@@ -2,65 +2,57 @@
   {
     "vectorizer": "BoW",
     "classifier": "MNB",
-    "label": "BoW + MNB",
-    "accuracy": 1.0,
-    "macro_f1": 1.0,
-    "time_s": 2.59
+    "accuracy": 0.617233,
+    "macro_f1": 0.592562,
+    "time_s": 8.74
   },
   {
     "vectorizer": "BoW",
     "classifier": "LogisticRegression",
-    "label": "BoW + LogisticRegression",
-    "accuracy": 1.0,
-    "macro_f1": 1.0,
-    "time_s": 6.1
+    "accuracy": 0.572491,
+    "macro_f1": 0.565086,
+    "time_s": 103.84
   },
   {
     "vectorizer": "BoW",
     "classifier": "LinearSVM",
-    "label": "BoW + LinearSVM",
-    "accuracy": 1.0,
-    "macro_f1": 1.0,
-    "time_s": 3.45
+    "accuracy": 0.560011,
+    "macro_f1": 0.550297,
+    "time_s": 44.58
   },
   {
     "vectorizer": "BoW",
     "classifier": "RandomForest",
-    "label": "BoW + RandomForest",
-    "accuracy": 1.0,
-    "macro_f1": 1.0,
-    "time_s": 4.72
+    "accuracy": 0.602762,
+    "macro_f1": 0.579792,
+    "time_s": 88.62
   },
   {
     "vectorizer": "TF-IDF",
     "classifier": "MNB",
-    "label": "TF-IDF + MNB",
-    "accuracy": 1.0,
-    "macro_f1": 1.0,
-    "time_s": 2.61
+    "accuracy": 0.669942,
+    "macro_f1": 0.646907,
+    "time_s": 10.53
   },
   {
     "vectorizer": "TF-IDF",
     "classifier": "LogisticRegression",
-    "label": "TF-IDF + LogisticRegression",
-    "accuracy": 1.0,
-    "macro_f1": 1.0,
-    "time_s": 7.17
+    "accuracy": 0.676845,
+    "macro_f1": 0.663748,
+    "time_s": 30.79
   },
   {
     "vectorizer": "TF-IDF",
     "classifier": "LinearSVM",
-    "label": "TF-IDF + LinearSVM",
-    "accuracy": 1.0,
-    "macro_f1": 1.0,
-    "time_s": 3.71
+    "accuracy": 0.683484,
+    "macro_f1": 0.670808,
+    "time_s": 11.78
   },
   {
     "vectorizer": "TF-IDF",
     "classifier": "RandomForest",
-    "label": "TF-IDF + RandomForest",
-    "accuracy": 1.0,
-    "macro_f1": 1.0,
-    "time_s": 5.12
+    "accuracy": 0.610993,
+    "macro_f1": 0.589067,
+    "time_s": 86.58
   }
 ]

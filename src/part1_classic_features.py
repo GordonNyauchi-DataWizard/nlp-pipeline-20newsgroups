@@ -63,7 +63,7 @@ def get_classifiers():
     return {
         "MNB":               MultinomialNB(alpha=0.1),
         "LogisticRegression":LogisticRegression(max_iter=1000, C=5, random_state=42,
-                                                 solver="lbfgs", multi_class="auto"),
+                                                 solver="lbfgs"),
         "LinearSVM":         LinearSVC(C=1.0, max_iter=2000, random_state=42),
         "RandomForest":      RandomForestClassifier(n_estimators=300, n_jobs=-1,
                                                      random_state=42),

@@ -1,16 +1,14 @@
 Topic Tree (partial — 2 levels shown for 2 largest clusters)
 
 =================================================================
-┣━ Cluster  0  [ 3000 docs]  does / people / system / apple
-  ┣━ Sub 0.0  [ 1500 docs]  processor / drive / hardware / memory
-  ┣━ Sub 0.1  [  750 docs]  font / linux / widget / motif
-  ┗━ Sub 0.2  [  750 docs]  manager / memory / service / explorer
-┣━ Cluster  1  [ 2250 docs]  rights / government / vote / argument
-┣━ Cluster  2  [ 2250 docs]  christian / prayer / many / meditation
-┣━ Cluster  3  [ 1500 docs]  dealer / brake / chain / miles
-┣━ Cluster  4  [ 2250 docs]  surgery / should / encryption / although
-┣━ Cluster  5  [ 3000 docs]  season / people / before / team
-  ┣━ Sub 5.0  [  750 docs]  asking / sell / sale / reasonable
-  ┣━ Sub 5.1  [ 1500 docs]  game / error / score / stats
-  ┗━ Sub 5.2  [  750 docs]  drawing / resolution / software / frame
-┗━ Cluster  6  [  750 docs]  exploration / orbit / mars / program
+┣━ Cluster  0  [ 1747 docs]  team / standings / posn
+┣━ Cluster  1  [  523 docs]  Miscellaneous
+┣━ Cluster  2  [ 4711 docs]  last / deleted / order
+┣━ Cluster  3  [ 6826 docs]  space / want / down
+  ┣━ Sub 3.0  [ 1049 docs]  government / clipper / clinton
+  ┣━ Sub 3.1  [ 4187 docs]  space / lunar / commercial
+  ┗━ Sub 3.2  [ 1590 docs]  well / stafford / forsale
+┗━ Cluster  4  [ 5039 docs]  apple / card / sale
+  ┣━ Sub 4.0  [ 1425 docs]  drive / monitor / sale
+  ┣━ Sub 4.1  [ 1705 docs]  scsi / disk / iisi
+  ┗━ Sub 4.2  [ 1909 docs]  exponent / graphics / info

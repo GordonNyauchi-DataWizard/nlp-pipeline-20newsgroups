@@ -1,26 +1,30 @@
 [
   {
     "classifier": "MNB",
-    "accuracy": 1.0,
-    "macro_f1": 1.0,
-    "time_s": 0.02
+    "accuracy": 0.6326340945300053,
+    "macro_f1": 0.587352841034402,
+    "time_s": 0.22376203536987305,
+    "embedding_model": "all-MiniLM-L6-v2"
   },
   {
     "classifier": "LogisticRegression",
-    "accuracy": 1.0,
-    "macro_f1": 1.0,
-    "time_s": 1.54
+    "accuracy": 0.667020711630377,
+    "macro_f1": 0.6550744506543038,
+    "time_s": 3.385328769683838,
+    "embedding_model": "all-MiniLM-L6-v2"
   },
   {
     "classifier": "LinearSVM",
-    "accuracy": 1.0,
-    "macro_f1": 1.0,
-    "time_s": 1.41
+    "accuracy": 0.6695432819968136,
+    "macro_f1": 0.6545737832582378,
+    "time_s": 8.47570252418518,
+    "embedding_model": "all-MiniLM-L6-v2"
   },
   {
     "classifier": "RandomForest",
-    "accuracy": 1.0,
-    "macro_f1": 1.0,
-    "time_s": 7.71
+    "accuracy": 0.651619755708975,
+    "macro_f1": 0.622899653771879,
+    "time_s": 26.018845796585083,
+    "embedding_model": "all-MiniLM-L6-v2"
   }
 ]
